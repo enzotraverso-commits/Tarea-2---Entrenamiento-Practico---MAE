@@ -1,0 +1,4 @@
+data/
+mlruns/
+*.pkl
+venv/
